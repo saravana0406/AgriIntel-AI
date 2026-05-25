@@ -1,4 +1,4 @@
-from ddgs import DDGS
+from duckduckgo_search import DDGS
 
 def ask_llm(question):
 
@@ -8,7 +8,7 @@ def ask_llm(question):
     if "rice growth" in q:
         return """
         To increase rice growth:
-        
+
         • Use balanced NPK fertilizers
         • Maintain proper irrigation
         • Remove weeds regularly
@@ -19,7 +19,7 @@ def ask_llm(question):
     elif "fertilizer" in q:
         return """
         Recommended fertilizers:
-        
+
         • Urea (Nitrogen)
         • DAP fertilizer
         • Organic compost
